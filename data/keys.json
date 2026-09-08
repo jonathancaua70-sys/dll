@@ -1,0 +1,13 @@
+{
+  "keys": {
+    "7ALEM-TEST-KEY-0001": {
+      "active": true,
+      "createdAt": "2026-03-24T00:00:00.000Z",
+      "expiresAt": null,
+      "maxDevices": 1,
+      "hwids": [],
+      "note": "demo key - delete in production",
+      "username": "Demo"
+    }
+  }
+}
